@@ -1,0 +1,742 @@
+{
+  "summary": {
+    "data": "synthetic",
+    "seed": 0,
+    "frames": 30,
+    "frames_needing_review": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      19,
+      20,
+      21
+    ],
+    "keypoints": 390,
+    "keypoints_needing_review": 9
+  },
+  "tasks": [
+    {
+      "data": {
+        "image": "synthetic://left/0000.png",
+        "frame": 0,
+        "needs_review": false,
+        "review_reasons": {}
+      },
+      "predictions": [
+        {
+          "model_version": "synthetic-demo",
+          "score": 0.802,
+          "result": [
+            {
+              "id": "f0-nose",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 50.295,
+                "y": 29.613,
+                "width": 0.5,
+                "keypointlabels": [
+                  "nose"
+                ]
+              },
+              "score": 0.906
+            },
+            {
+              "id": "f0-left_shoulder",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 53.149,
+                "y": 36.187,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_shoulder"
+                ]
+              },
+              "score": 0.829
+            },
+            {
+              "id": "f0-right_shoulder",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 46.731,
+                "y": 35.575,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_shoulder"
+                ]
+              },
+              "score": 0.906
+            },
+            {
+              "id": "f0-left_elbow",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 54.449,
+                "y": 45.469,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_elbow"
+                ]
+              },
+              "score": 0.802
+            },
+            {
+              "id": "f0-right_elbow",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 44.997,
+                "y": 45.048,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_elbow"
+                ]
+              },
+              "score": 0.826
+            },
+            {
+              "id": "f0-left_wrist",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 55.459,
+                "y": 53.745,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_wrist"
+                ]
+              },
+              "score": 0.859
+            },
+            {
+              "id": "f0-right_wrist",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 44.804,
+                "y": 53.772,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_wrist"
+                ]
+              },
+              "score": 0.923
+            },
+            {
+              "id": "f0-left_hip",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 51.928,
+                "y": 51.627,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_hip"
+                ]
+              },
+              "score": 0.916
+            },
+            {
+              "id": "f0-right_hip",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 48.004,
+                "y": 51.645,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_hip"
+                ]
+              },
+              "score": 0.814
+            },
+            {
+              "id": "f0-left_knee",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 52.181,
+                "y": 64.897,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_knee"
+                ]
+              },
+              "score": 0.845
+            },
+            {
+              "id": "f0-right_knee",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 47.963,
+                "y": 65.372,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_knee"
+                ]
+              },
+              "score": 0.909
+            },
+            {
+              "id": "f0-left_ankle",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 52.273,
+                "y": 78.402,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_ankle"
+                ]
+              },
+              "score": 0.875
+            },
+            {
+              "id": "f0-right_ankle",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 47.771,
+                "y": 78.763,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_ankle"
+                ]
+              },
+              "score": 0.891
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "data": {
+        "image": "synthetic://left/0009.png",
+        "frame": 9,
+        "needs_review": true,
+        "review_reasons": {
+          "right_wrist": [
+            "low_confidence",
+            "view_disagreement"
+          ]
+        }
+      },
+      "predictions": [
+        {
+          "model_version": "synthetic-demo",
+          "score": 0.3,
+          "result": [
+            {
+              "id": "f9-nose",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 51.814,
+                "y": 29.75,
+                "width": 0.5,
+                "keypointlabels": [
+                  "nose"
+                ]
+              },
+              "score": 0.846
+            },
+            {
+              "id": "f9-left_shoulder",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 54.62,
+                "y": 36.437,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_shoulder"
+                ]
+              },
+              "score": 0.952
+            },
+            {
+              "id": "f9-right_shoulder",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 48.139,
+                "y": 35.477,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_shoulder"
+                ]
+              },
+              "score": 0.875
+            },
+            {
+              "id": "f9-left_elbow",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 55.961,
+                "y": 45.506,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_elbow"
+                ]
+              },
+              "score": 0.961
+            },
+            {
+              "id": "f9-right_elbow",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 46.506,
+                "y": 45.236,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_elbow"
+                ]
+              },
+              "score": 0.85
+            },
+            {
+              "id": "f9-left_wrist",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 58.069,
+                "y": 53.792,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_wrist"
+                ]
+              },
+              "score": 0.824
+            },
+            {
+              "id": "f9-right_wrist",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 45.448,
+                "y": 53.811,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_wrist"
+                ]
+              },
+              "score": 0.3
+            },
+            {
+              "id": "f9-left_hip",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 53.164,
+                "y": 51.48,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_hip"
+                ]
+              },
+              "score": 0.946
+            },
+            {
+              "id": "f9-right_hip",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 49.511,
+                "y": 51.409,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_hip"
+                ]
+              },
+              "score": 0.804
+            },
+            {
+              "id": "f9-left_knee",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 53.704,
+                "y": 64.664,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_knee"
+                ]
+              },
+              "score": 0.845
+            },
+            {
+              "id": "f9-right_knee",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 49.594,
+                "y": 65.059,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_knee"
+                ]
+              },
+              "score": 0.899
+            },
+            {
+              "id": "f9-left_ankle",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 53.563,
+                "y": 78.199,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_ankle"
+                ]
+              },
+              "score": 0.867
+            },
+            {
+              "id": "f9-right_ankle",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 49.218,
+                "y": 78.924,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_ankle"
+                ]
+              },
+              "score": 0.851
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "data": {
+        "image": "synthetic://left/0020.png",
+        "frame": 20,
+        "needs_review": true,
+        "review_reasons": {
+          "left_ankle": [
+            "jitter"
+          ]
+        }
+      },
+      "predictions": [
+        {
+          "model_version": "synthetic-demo",
+          "score": 0.804,
+          "result": [
+            {
+              "id": "f20-nose",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 53.461,
+                "y": 29.892,
+                "width": 0.5,
+                "keypointlabels": [
+                  "nose"
+                ]
+              },
+              "score": 0.841
+            },
+            {
+              "id": "f20-left_shoulder",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 56.172,
+                "y": 36.433,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_shoulder"
+                ]
+              },
+              "score": 0.824
+            },
+            {
+              "id": "f20-right_shoulder",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 50.122,
+                "y": 36.064,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_shoulder"
+                ]
+              },
+              "score": 0.821
+            },
+            {
+              "id": "f20-left_elbow",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 57.652,
+                "y": 45.524,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_elbow"
+                ]
+              },
+              "score": 0.937
+            },
+            {
+              "id": "f20-right_elbow",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 48.303,
+                "y": 45.185,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_elbow"
+                ]
+              },
+              "score": 0.804
+            },
+            {
+              "id": "f20-left_wrist",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 57.343,
+                "y": 53.46,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_wrist"
+                ]
+              },
+              "score": 0.874
+            },
+            {
+              "id": "f20-right_wrist",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 49.268,
+                "y": 53.983,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_wrist"
+                ]
+              },
+              "score": 0.811
+            },
+            {
+              "id": "f20-left_hip",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 54.894,
+                "y": 51.615,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_hip"
+                ]
+              },
+              "score": 0.888
+            },
+            {
+              "id": "f20-right_hip",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 51.348,
+                "y": 51.468,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_hip"
+                ]
+              },
+              "score": 0.904
+            },
+            {
+              "id": "f20-left_knee",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 55.279,
+                "y": 64.576,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_knee"
+                ]
+              },
+              "score": 0.855
+            },
+            {
+              "id": "f20-right_knee",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 51.278,
+                "y": 64.946,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_knee"
+                ]
+              },
+              "score": 0.842
+            },
+            {
+              "id": "f20-left_ankle",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 58.848,
+                "y": 74.121,
+                "width": 0.5,
+                "keypointlabels": [
+                  "left_ankle"
+                ]
+              },
+              "score": 0.81
+            },
+            {
+              "id": "f20-right_ankle",
+              "type": "keypointlabels",
+              "from_name": "keypoints",
+              "to_name": "image",
+              "original_width": 1280,
+              "original_height": 720,
+              "value": {
+                "x": 50.885,
+                "y": 78.472,
+                "width": 0.5,
+                "keypointlabels": [
+                  "right_ankle"
+                ]
+              },
+              "score": 0.823
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
